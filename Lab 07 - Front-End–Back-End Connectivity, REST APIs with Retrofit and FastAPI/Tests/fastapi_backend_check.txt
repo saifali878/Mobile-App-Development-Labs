@@ -1,0 +1,3 @@
+﻿Loaded ADVISORIES_DB count: 4
+Validated VisitDto: {'client_id': 'test-1', 'field_name': 'North Plot', 'district': 'Multan', 'pest_score': 5, 'notes': 'Check ok', 'recorded_at': None}
+FastAPI app object present: False

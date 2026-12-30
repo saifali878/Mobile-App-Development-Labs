@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pk.edu.mnsuam.kissan.Lab05CatalogTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-28T17:34:11.100Z" hostname="DESKTOP-OGUP5VB" time="0.098">
+  <properties/>
+  <testcase name="catalog_hasUniqueStableKeysAndAudioAssets" classname="pk.edu.mnsuam.kissan.Lab05CatalogTest" time="0.083"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

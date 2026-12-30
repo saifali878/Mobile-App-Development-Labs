@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kissan Mausam</string>
+    <string name="subtitle">MNSUAM Field Advisory • South Punjab</string>
+    <string name="weather_badge">Multan • 24°C • Clear Sky</string>
+    <string name="season_label">Rabi Season • Daily Crop Tip</string>
+    <string name="tip_counter">Tip %1$d of %2$d</string>
+    <string name="crop_illustration_desc">Illustration of healthy wheat crop under clear sunlight</string>
+    <string name="tip_wheat_title">Wheat — Crown-Root Initiation</string>
+    <string name="tip_wheat_body">Irrigate wheat at crown-root initiation (20–25 days after sowing).</string>
+    <string name="tip_cotton_title">Cotton — Whitefly Monitoring</string>
+    <string name="tip_cotton_body">Inspect the underside of upper leaves early morning; scout 20 plants per acre before spraying.</string>
+    <string name="tip_mango_title">Mango — Orchard Hygiene</string>
+    <string name="tip_mango_body">Remove fallen fruit and dry twigs weekly to reduce hopper and fruit fly shelter in Multan orchards.</string>
+    <string name="btn_next_tip">Next Crop Tip</string>
+    <string name="footer_lab">IT-603 Lab 01 • Kotlin &amp; Jetpack Compose</string>
+    <string name="footer_pkg">Package: pk.edu.mnsuam.kissan</string>
+</resources>

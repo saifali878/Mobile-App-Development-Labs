@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pk.edu.mnsuam.kissan.Lab12ReleaseTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-28T17:48:11.646Z" hostname="DESKTOP-OGUP5VB" time="0.024">
+  <properties/>
+  <testcase name="releaseMetadata_usesValidSemverAndPositiveCode" classname="pk.edu.mnsuam.kissan.Lab12ReleaseTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

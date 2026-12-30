@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kissan Registration</string>
+    <string name="lab_subtitle">Lab 03 • Material 3 Form, Validation &amp; Accessibility</string>
+    <string name="form_heading">Farmer Registration Form</string>
+    <string name="label_name">Full Name</string>
+    <string name="label_cnic">CNIC (13 digits)</string>
+    <string name="label_phone">Mobile Number (03XXXXXXXXX)</string>
+    <string name="label_district">District</string>
+    <string name="label_land_size">Land Size (Acres)</string>
+    <string name="label_crops">Select Primary Crops</string>
+    <string name="btn_register">Register Farmer</string>
+    <string name="btn_reset">Reset Form</string>
+    <string name="msg_registered">Registration saved for %1$s (%2$s, %3$s acres).</string>
+    <string name="hint_crops_required">Select at least one crop to enable registration.</string>
+    <string name="cd_form_header">Farmer registration form header</string>
+</resources>

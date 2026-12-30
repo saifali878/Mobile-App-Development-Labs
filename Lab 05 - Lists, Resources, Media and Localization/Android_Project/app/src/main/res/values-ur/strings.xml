@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کسان رہنما</string>
+    <string name="lab_subtitle">لیب 05 • فہرستیں، آڈیو میڈیا اور اردو RTL</string>
+    <string name="btn_play_audio">آڈیو مشورہ سنیں</string>
+    <string name="btn_stop_audio">آڈیو بند کریں</string>
+    <string name="audio_playing">چل رہا ہے: %1$s</string>
+    <string name="audio_ready">مقامی آڈیو مشورہ سننے کے لیے پلے دبائیں۔</string>
+    <string name="season_rabi">ربیع</string>
+    <string name="season_kharif">خریف</string>
+    <string name="season_perennial">دائمی</string>
+    <string name="season_annual">سالانہ</string>
+    <string name="crop_wheat">گندم</string>
+    <string name="summary_wheat">بوائی کے 20 سے 25 دن بعد تاجی جڑ کے مرحلے پر پہلا پانی لگائیں۔</string>
+    <string name="crop_cotton">کپاس</string>
+    <string name="summary_cotton">سپرے سے قبل صبح سویرے فی ایکڑ 20 پودوں پر سفید مکھی کی سکاؤٹنگ کریں۔</string>
+    <string name="crop_mango">آم</string>
+    <string name="summary_mango">پھل کی مکھی اور تیلا روکنے کے لیے گرے ہوئے پھل ہر ہفتے ہٹائیں۔</string>
+    <string name="crop_rice">چاول</string>
+    <string name="summary_rice">شگوفے بننے کے دوران کھیت میں 2 سے 3 انچ پانی برقرار رکھیں۔</string>
+    <string name="crop_sugarcane">گنا</string>
+    <string name="summary_sugarcane">برسات کے موسم میں گرنے سے بچانے کے لیے گنے پر مٹی چڑھائیں۔</string>
+    <string name="theme_toggle">ڈارک / لائٹ تھیم</string>
+</resources>

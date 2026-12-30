@@ -1,0 +1,96 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="140dp"
+    android:viewportWidth="240"
+    android:viewportHeight="140">
+    <!-- Sky background -->
+    <path
+        android:fillColor="#E3F2E6"
+        android:pathData="M0,0h240v140h-240z" />
+    <!-- Sun -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M188,36m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M188,36m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <!-- Distant hills -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M0,98 Q60,72 130,96 T240,86 L240,140 L0,140 Z" />
+    <!-- Foreground field -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M0,108 Q90,94 180,108 T240,104 L240,140 L0,140 Z" />
+    <!-- Wheat stalks -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FBC02D"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M56,126 Q54,90 62,56" />
+    <path
+        android:fillColor="#FBC02D"
+        android:pathData="M62,56 C55,54 54,46 61,42 C67,46 67,54 62,56 Z" />
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M58,68 C51,67 49,60 55,56 C61,60 62,67 58,68 Z" />
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M62,68 C69,67 71,60 65,56 C59,60 58,67 62,68 Z" />
+    <path
+        android:fillColor="#FBC02D"
+        android:pathData="M56,82 C49,81 47,74 53,70 C59,74 60,81 56,82 Z" />
+    <path
+        android:fillColor="#FBC02D"
+        android:pathData="M60,82 C67,81 69,74 63,70 C57,74 56,81 60,82 Z" />
+    <!-- Second wheat stalk -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFE082"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M100,128 Q102,86 96,48" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M96,48 C89,46 89,37 96,33 C102,37 102,46 96,48 Z" />
+    <path
+        android:fillColor="#FBC02D"
+        android:pathData="M94,62 C86,61 85,53 92,49 C98,53 98,61 94,62 Z" />
+    <path
+        android:fillColor="#FBC02D"
+        android:pathData="M99,62 C107,61 108,53 101,49 C95,53 95,61 99,62 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M96,76 C88,75 87,67 94,63 C100,67 100,75 96,76 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M101,76 C109,75 110,67 103,63 C97,67 97,75 101,76 Z" />
+    <!-- Third wheat stalk -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FBC02D"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M138,126 Q142,92 135,60" />
+    <path
+        android:fillColor="#FBC02D"
+        android:pathData="M135,60 C128,58 128,50 135,46 C141,50 141,58 135,60 Z" />
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M133,73 C126,72 125,65 131,61 C137,65 137,72 133,73 Z" />
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M138,73 C145,72 146,65 140,61 C134,65 134,72 138,73 Z" />
+    <!-- Field furrows -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1B5E20"
+        android:strokeWidth="2"
+        android:pathData="M24,138 Q65,118 112,114" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1B5E20"
+        android:strokeWidth="2"
+        android:pathData="M150,138 Q168,120 198,116" />
+</vector>

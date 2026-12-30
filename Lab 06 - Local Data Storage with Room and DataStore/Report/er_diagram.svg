@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="280" rx="8" fill="#f6fbf6" stroke="#1b5e20" stroke-width="2"/>
+  <rect width="800" height="38" rx="8" fill="#1b5e20"/>
+  <rect y="22" width="800" height="16" fill="#1b5e20"/>
+  <text x="400" y="25" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Lab 06 — Entity-Relationship Diagram (Schema v2 with Migration 1 → 2)</text>
+
+  <!-- Farmer -->
+  <rect x="24" y="64" width="210" height="162" rx="6" fill="#fff" stroke="#1b5e20" stroke-width="1.6"/>
+  <rect x="24" y="64" width="210" height="30" rx="6" fill="#c8e6c9"/>
+  <text x="129" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0a2e0e">Farmer</text>
+  <g font-family="Consolas, monospace" font-size="11" fill="#1c2820">
+    <text x="36" y="114">PK  id : INTEGER (AI)</text>
+    <text x="36" y="138">    name : TEXT NOT NULL</text>
+    <text x="36" y="162">UQ  cnic : TEXT NOT NULL</text>
+    <text x="36" y="186">    district : TEXT NOT NULL</text>
+  </g>
+
+  <!-- FieldPlot -->
+  <rect x="292" y="64" width="216" height="178" rx="6" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+  <rect x="292" y="64" width="216" height="30" rx="6" fill="#bbdefb"/>
+  <text x="400" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0d47a1">FieldPlot</text>
+  <g font-family="Consolas, monospace" font-size="11" fill="#1c2820">
+    <text x="304" y="114">PK  id : INTEGER (AI)</text>
+    <text x="304" y="138" fill="#1565c0">FK  farmerId : INTEGER</text>
+    <text x="304" y="162">    title : TEXT NOT NULL</text>
+    <text x="304" y="186">    crop : TEXT NOT NULL</text>
+    <text x="304" y="210">    acres : REAL NOT NULL</text>
+  </g>
+
+  <!-- Visit -->
+  <rect x="566" y="54" width="210" height="206" rx="6" fill="#fff" stroke="#e65100" stroke-width="1.6"/>
+  <rect x="566" y="54" width="210" height="30" rx="6" fill="#ffe0b2"/>
+  <text x="671" y="74" text-anchor="middle" font-size="12.5" font-weight="700" fill="#bf360c">Visit (v2)</text>
+  <g font-family="Consolas, monospace" font-size="11" fill="#1c2820">
+    <text x="578" y="102">PK  id : INTEGER (AI)</text>
+    <text x="578" y="124" fill="#e65100">FK  fieldId : INTEGER</text>
+    <text x="578" y="146">    dateMillis : INTEGER</text>
+    <text x="578" y="168">    pestScore : INTEGER</text>
+    <text x="578" y="190">    notes : TEXT NOT NULL</text>
+    <text x="578" y="212">    synced : INTEGER (0/1)</text>
+    <text x="578" y="236" font-weight="700" fill="#2e7d32">+   photoUri : TEXT (v2)</text>
+  </g>
+
+  <!-- Relations -->
+  <line x1="234" y1="138" x2="292" y2="138" stroke="#1b5e20" stroke-width="2"/>
+  <text x="263" y="129" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1b5e20">1 : N</text>
+  <text x="263" y="154" text-anchor="middle" font-size="9" fill="#455a64">CASCADE</text>
+
+  <line x1="508" y1="124" x2="566" y2="124" stroke="#1565c0" stroke-width="2"/>
+  <text x="537" y="115" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1565c0">1 : N</text>
+  <text x="537" y="140" text-anchor="middle" font-size="9" fill="#455a64">CASCADE</text>
+</svg>

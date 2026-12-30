@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pk.edu.mnsuam.kissan.Lab02UnitTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-28T18:14:16.679Z" hostname="DESKTOP-OGUP5VB" time="0.171">
+  <properties/>
+  <testcase name="lifecycleStore_recordsInReverseChronologicalOrderAndClears" classname="pk.edu.mnsuam.kissan.Lab02UnitTest" time="0.069"/>
+  <testcase name="cropCatalog_containsExpectedIdsAndLookupWorks" classname="pk.edu.mnsuam.kissan.Lab02UnitTest" time="0.048"/>
+  <testcase name="intentsHelper_formatsDialUriAndShareText" classname="pk.edu.mnsuam.kissan.Lab02UnitTest" time="0.032"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

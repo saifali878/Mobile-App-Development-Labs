@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pk.edu.mnsuam.kissan.Lab09WorkPolicyTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-30T18:59:22.797Z" hostname="DESKTOP-OGUP5VB" time="0.216">
+  <properties/>
+  <testcase name="policyConstants_matchManualSpecification" classname="pk.edu.mnsuam.kissan.Lab09WorkPolicyTest" time="0.2"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

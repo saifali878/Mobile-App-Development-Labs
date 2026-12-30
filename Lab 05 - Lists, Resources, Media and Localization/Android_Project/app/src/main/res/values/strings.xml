@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kissan Guide</string>
+    <string name="lab_subtitle">Lab 05 • Lists, Media, Dark Theme &amp; Urdu RTL</string>
+    <string name="btn_play_audio">Play Audio Advisory</string>
+    <string name="btn_stop_audio">Stop Audio</string>
+    <string name="audio_playing">Playing: %1$s</string>
+    <string name="audio_ready">Tap a crop or Play to hear the local audio advisory.</string>
+    <string name="season_rabi">Rabi</string>
+    <string name="season_kharif">Kharif</string>
+    <string name="season_perennial">Perennial</string>
+    <string name="season_annual">Annual</string>
+    <string name="crop_wheat">Wheat (Gandum)</string>
+    <string name="summary_wheat">Irrigate at crown-root initiation (20–25 days after sowing).</string>
+    <string name="crop_cotton">Cotton (Kapas)</string>
+    <string name="summary_cotton">Scout 20 plants/acre for whitefly early morning before spraying.</string>
+    <string name="crop_mango">Mango (Aam)</string>
+    <string name="summary_mango">Remove fallen fruit weekly to control mango hopper and fruit fly.</string>
+    <string name="crop_rice">Rice (Chawal)</string>
+    <string name="summary_rice">Maintain 2–3 inches standing water during active tillering.</string>
+    <string name="crop_sugarcane">Sugarcane (Ganna)</string>
+    <string name="summary_sugarcane">Earth up stalks to prevent lodging during monsoon winds.</string>
+    <string name="theme_toggle">Toggle Dark / Light</string>
+</resources>

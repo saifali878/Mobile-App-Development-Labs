@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pk.edu.mnsuam.kissan.PesticideCalculatorTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-29T17:24:44.689Z" hostname="DESKTOP-OGUP5VB" time="0.163">
+  <properties/>
+  <testcase name="convertsAllFourUnitsToAcresAndBack" classname="pk.edu.mnsuam.kissan.PesticideCalculatorTest" time="0.064"/>
+  <testcase name="rejectsZeroArea" classname="pk.edu.mnsuam.kissan.PesticideCalculatorTest" time="0.016"/>
+  <testcase name="sanitizeDecimal_allowsSingleDecimalAndDigitsOnly" classname="pk.edu.mnsuam.kissan.PesticideCalculatorTest" time="0.005"/>
+  <testcase name="validatesAreaTankAndCustomDoseInputs" classname="pk.edu.mnsuam.kissan.PesticideCalculatorTest" time="0.047"/>
+  <testcase name="supportsCustomDoseRateOverride" classname="pk.edu.mnsuam.kissan.PesticideCalculatorTest" time="0.006"/>
+  <testcase name="rejectsOversizedTankCapacity" classname="pk.edu.mnsuam.kissan.PesticideCalculatorTest" time="0.0"/>
+  <testcase name="roundsUpPartialTankCorrectly" classname="pk.edu.mnsuam.kissan.PesticideCalculatorTest" time="0.0"/>
+  <testcase name="calculatesCorrectTankMixForFourAcres" classname="pk.edu.mnsuam.kissan.PesticideCalculatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

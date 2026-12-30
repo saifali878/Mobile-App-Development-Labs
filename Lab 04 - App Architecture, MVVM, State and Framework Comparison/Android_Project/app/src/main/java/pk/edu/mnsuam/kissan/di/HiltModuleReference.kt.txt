@@ -1,0 +1,26 @@
+// Reference Hilt module equivalent to AppContainer (for Lab 04 MVVM + DI discussion)
+// To activate Hilt with KSP, add hilt-android and hilt-compiler plugins in libs.versions.toml.
+package pk.edu.mnsuam.kissan.di
+
+import dagger.Module
+import dagger.Provides
+import dagger.hilt.InstallIn
+import dagger.hilt.components.SingletonComponent
+import pk.edu.mnsuam.kissan.data.CropDataSource
+import pk.edu.mnsuam.kissan.data.CropRepository
+import pk.edu.mnsuam.kissan.data.DefaultCropRepository
+import pk.edu.mnsuam.kissan.data.LocalCropDataSource
+import javax.inject.Singleton
+
+@Module
+@InstallIn(SingletonComponent::class)
+object CropModule {
+    @Provides
+    @Singleton
+    fun provideCropDataSource(): CropDataSource = LocalCropDataSource()
+
+    @Provides
+    @Singleton
+    fun provideCropRepository(dataSource: CropDataSource): CropRepository =
+        DefaultCropRepository(dataSource)
+}

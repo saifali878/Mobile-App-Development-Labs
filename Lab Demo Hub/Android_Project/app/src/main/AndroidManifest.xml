@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <queries>
+        <package android:name="pk.edu.mnsuam.kissan" />
+        <package android:name="pk.edu.mnsuam.kissan.lab02" />
+        <package android:name="pk.edu.mnsuam.kissan.lab03" />
+        <package android:name="pk.edu.mnsuam.kissan.lab04" />
+        <package android:name="pk.edu.mnsuam.kissan.lab05" />
+        <package android:name="pk.edu.mnsuam.kissan.lab06" />
+        <package android:name="pk.edu.mnsuam.kissan.lab07" />
+        <package android:name="pk.edu.mnsuam.kissan.lab08" />
+        <package android:name="pk.edu.mnsuam.kissan.lab09" />
+        <package android:name="pk.edu.mnsuam.kissan.lab10" />
+        <package android:name="pk.edu.mnsuam.kissan.lab11" />
+        <package android:name="pk.edu.mnsuam.kissan.lab12" />
+        <package android:name="pk.edu.mnsuam.kissan.oel" />
+        <package android:name="pk.edu.mnsuam.kissan.ccp" />
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:label="IT-603 Lab Demo Hub"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

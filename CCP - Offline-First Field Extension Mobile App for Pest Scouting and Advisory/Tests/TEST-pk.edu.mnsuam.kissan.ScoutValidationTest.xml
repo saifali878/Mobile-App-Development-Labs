@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pk.edu.mnsuam.kissan.ScoutValidationTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-29T17:33:54.350Z" hostname="DESKTOP-OGUP5VB" time="0.145">
+  <properties/>
+  <testcase name="validateRecord_checksNameNotesAndPestScore" classname="pk.edu.mnsuam.kissan.ScoutValidationTest" time="0.104"/>
+  <testcase name="buildVisitPayloadJson_containsCoreFields" classname="pk.edu.mnsuam.kissan.ScoutValidationTest" time="0.015"/>
+  <testcase name="catalog_hasFiveBilingualAdvisoriesWithWavAssets" classname="pk.edu.mnsuam.kissan.ScoutValidationTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

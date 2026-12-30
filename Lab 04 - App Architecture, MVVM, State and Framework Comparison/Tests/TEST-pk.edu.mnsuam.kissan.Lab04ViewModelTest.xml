@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pk.edu.mnsuam.kissan.Lab04ViewModelTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-28T18:36:08.583Z" hostname="DESKTOP-OGUP5VB" time="0.653">
+  <properties/>
+  <testcase name="state_emitsErrorWhenRepositoryFails" classname="pk.edu.mnsuam.kissan.Lab04ViewModelTest" time="0.591"/>
+  <testcase name="state_filtersCropsBySeasonAndHandlesEmptyResult" classname="pk.edu.mnsuam.kissan.Lab04ViewModelTest" time="0.044"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

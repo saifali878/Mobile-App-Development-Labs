@@ -1,0 +1,36 @@
+name: Android CI (IT-603 Lab 12)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Cache Gradle packages
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Run Unit Tests, Lint & Debug Build
+        working-directory: "Lab 01 - Android Development Environment, Project Structure and First Compose App/Android_Project"
+        run: |
+          chmod +x gradlew || true
+          gradle testDebugUnitTest lintDebug assembleDebug --no-daemon
+
+      - name: Upload Test Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unit-test-reports
+          path: "**/build/reports/tests/**"

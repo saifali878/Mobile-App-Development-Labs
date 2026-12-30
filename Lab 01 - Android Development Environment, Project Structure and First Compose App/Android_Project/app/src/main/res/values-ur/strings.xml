@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کسان موسم</string>
+    <string name="subtitle">ایم این ایس زرعی یونیورسٹی • جنوبی پنجاب</string>
+    <string name="weather_badge">ملتان • 24°C • مطلع صاف</string>
+    <string name="season_label">موسمِ ربیع • آج کا زرعی مشورہ</string>
+    <string name="tip_counter">مشورہ %1$d از %2$d</string>
+    <string name="crop_illustration_desc">صاف دھوپ میں صحت مند گندم کی فصل کی تصویر</string>
+    <string name="tip_wheat_title">گندم — پہلی آبپاشی (تاجی جڑ)</string>
+    <string name="tip_wheat_body">بوائی کے 20 سے 25 دن بعد گندم کو پہلا پانی ضرور لگائیں۔</string>
+    <string name="tip_cotton_title">کپاس — سفید مکھی کی نگرانی</string>
+    <string name="tip_cotton_body">صبح سویرے پتوں کی نچلی سطح کا معائنہ کریں؛ سپرے سے قبل فی ایکڑ 20 پودوں کی پیسٹ سکاؤٹنگ کریں۔</string>
+    <string name="tip_mango_title">آم — باغ کی صفائی</string>
+    <string name="tip_mango_body">ملتان کے باغات میں پھل کی مکھی اور تیلا روکنے کے لیے گرے ہوئے پھل اور خشک ٹہنیاں ہٹا دیں۔</string>
+    <string name="btn_next_tip">اگلا مشورہ</string>
+    <string name="footer_lab">IT-603 لیب 01 • کوٹلن اور جیٹ پیک کمپوز</string>
+    <string name="footer_pkg">پیکج: pk.edu.mnsuam.kissan</string>
+</resources>

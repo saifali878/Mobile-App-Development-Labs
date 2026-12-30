@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pk.edu.mnsuam.kissan.Lab03ValidationTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-28T18:24:01.629Z" hostname="DESKTOP-OGUP5VB" time="0.205">
+  <properties/>
+  <testcase name="cnicValidation_accepts13DigitsOnly" classname="pk.edu.mnsuam.kissan.Lab03ValidationTest" time="0.097"/>
+  <testcase name="viewModel_enablesSubmitOnlyWhenAllFieldsValid" classname="pk.edu.mnsuam.kissan.Lab03ValidationTest" time="0.092"/>
+  <testcase name="phoneValidation_acceptsPakistaniMobileFormat" classname="pk.edu.mnsuam.kissan.Lab03ValidationTest" time="0.001"/>
+  <testcase name="landSizeValidation_requiresPositiveNumber" classname="pk.edu.mnsuam.kissan.Lab03ValidationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

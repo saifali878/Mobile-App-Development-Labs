@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کسان رجسٹریشن</string>
+    <string name="lab_subtitle">لیب 03 • مٹیریل 3 فارم، تصدیق اور رسائی</string>
+    <string name="form_heading">کسان رجسٹریشن فارم</string>
+    <string name="label_name">مکمل نام</string>
+    <string name="label_cnic">شناختی کارڈ نمبر (13 ہندسے)</string>
+    <string name="label_phone">موبائل نمبر (03XXXXXXXXX)</string>
+    <string name="label_district">ضلع</string>
+    <string name="label_land_size">رقبہ (ایکڑ)</string>
+    <string name="label_crops">اہم فصلیں منتخب کریں</string>
+    <string name="btn_register">کسان رجسٹر کریں</string>
+    <string name="btn_reset">فارم صاف کریں</string>
+    <string name="msg_registered">%1$s کی رجسٹریشن محفوظ ہو گئی (%2$s، %3$s ایکڑ)۔</string>
+    <string name="hint_crops_required">رجسٹریشن کے لیے کم از کم ایک فصل منتخب کریں۔</string>
+    <string name="cd_form_header">کسان رجسٹریشن فارم کا عنوان</string>
+</resources>
